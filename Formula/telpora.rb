@@ -1,26 +1,26 @@
 class Telpora < Formula
   desc "Secure localhost tunnels, request inspector, and multi-stack workbench"
   homepage "https://telpora.com"
-  version "0.0.3"
+  version "0.9.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/telpora/telpora/releases/download/v0.0.3/telpora-darwin-arm64.tar.gz"
-      sha256 "f5f69e159e055d529b30e04becb4ae16e66c63f663aed87b918d18d78ffc30a8"
+      url "https://github.com/telpora/telpora/releases/download/v0.9.1/telpora-darwin-arm64.tar.gz"
+      sha256 "e977be8c159d86f98f45b791aecd24b2f3d9579582a46fca18b273d86e84f5f2"
     else
-      url "https://github.com/telpora/telpora/releases/download/v0.0.3/telpora-darwin-amd64.tar.gz"
-      sha256 "f134f84a9e718da216003ff854ab19d50fd91cd770d76e14b66252d038da7fe0"
+      url "https://github.com/telpora/telpora/releases/download/v0.9.1/telpora-darwin-amd64.tar.gz"
+      sha256 "0e55f25e4bcae23411108285fe93d4ea59d45c3493a29670af592023aba0ccd8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/telpora/telpora/releases/download/v0.0.3/telpora-linux-arm64.tar.gz"
-      sha256 "b34a3f9882b9c25f3a05786e7fd0b07cf56d0da17ccfa2c2596c95dc395c1d73"
+      url "https://github.com/telpora/telpora/releases/download/v0.9.1/telpora-linux-arm64.tar.gz"
+      sha256 "a14b5744f804420bc861ba93868aa25452ca2f9e749a71602c2fb0cfe940e16a"
     else
-      url "https://github.com/telpora/telpora/releases/download/v0.0.3/telpora-linux-amd64.tar.gz"
-      sha256 "268dd34d94b8f312a4e89be86510bd2b9c84b993a7e05dd2c5eff1ac3b8575bd"
+      url "https://github.com/telpora/telpora/releases/download/v0.9.1/telpora-linux-amd64.tar.gz"
+      sha256 "5863543d71e9848eb4fa111be7729aa5327e30b9178105d456cace09fc8491bd"
     end
   end
 

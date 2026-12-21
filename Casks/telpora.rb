@@ -1,13 +1,13 @@
 cask "telpora" do
-  version "0.0.3"
+  version "0.9.1"
 
   on_arm do
-    sha256 "5b1a13fdceefa7c03592c045ed7676ecdc33ae4e8fe5ea0c69e640d7d6807660"
-    url "https://github.com/telpora/telpora/releases/download/v0.0.3/Telpora_0.0.3_aarch64.dmg"
+    sha256 "c0c0a5d0655cbeac85ee9f337d0aace1ee778b6129cfa23f07aa7a24a88599ce"
+    url "https://github.com/telpora/telpora/releases/download/v0.9.1/Telpora_0.9.1_aarch64.dmg"
   end
   on_intel do
-    sha256 "d9c591f5d05133c0768695b3b0f797f8c3be27e8ec2b1fa2bc8d214d236621c3"
-    url "https://github.com/telpora/telpora/releases/download/v0.0.3/Telpora_0.0.3_x64.dmg"
+    sha256 "9dad8c7bfe41311af5ff30bb565777594b6fc7da7bbaf8619c00d3760d786a82"
+    url "https://github.com/telpora/telpora/releases/download/v0.9.1/Telpora_0.9.1_x64.dmg"
   end
 
   name "Telpora"
